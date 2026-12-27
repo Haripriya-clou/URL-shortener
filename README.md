@@ -192,4 +192,4 @@ curl http://localhost:8080/actuator/health
 
 ## 🧑‍💻 Author
 
-Built with ❤️ by **Haripriya** | [github.com/Haripriya-clou](https://github.com/Haripriya-clou)
+Built with by **Haripriya** | [github.com/Haripriya-clou](https://github.com/Haripriya-clou)
